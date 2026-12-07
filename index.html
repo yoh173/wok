@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>爆炒异世界！猫娘主厨的大叔魂 | 官方网站</title>
+<meta name="description" content="俯视角动作 × 餐厅经营。暴脾气的中餐特级厨师醒来竟成了异世界猫娘！下地城砍怪搜刮、斩首领、坐热气球撤离，再回小馆亲自颠锅掌勺。">
+<meta name="theme-color" content="#0b1a11">
+<meta property="og:type" content="website">
+<meta property="og:title" content="爆炒异世界！猫娘主厨的大叔魂 | Wok in Another World">
+<meta property="og:description" content="外表是软萌猫娘，灵魂是暴躁大厨。下地城搜刮魔物食材，回小馆颠锅开张。Steam 现已开放愿望单与免费试玩。">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/ui/favicon.png">
+<link rel="apple-touch-icon" href="img/ui/apple-touch-icon.png">
+<link rel="preload" as="image" href="img/ui/hero-poster.webp">
+<link rel="stylesheet" href="css/style.css?v=33">
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="nav" id="nav">
+  <a class="nav-brand" href="#home" aria-label="Home">
+    <img src="img/ui/icon.webp" alt="" width="40" height="40">
+    <span data-i18n="brand">爆炒异世界！</span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#home" data-i18n="nav.home">首页</a>
+    <a href="#characters" data-i18n="nav.chars">角色</a>
+    <a href="#story" data-i18n="nav.story">世界观</a>
+    <a href="#gameplay" data-i18n="nav.play">玩法</a>
+    <a href="#media" data-i18n="nav.media">影像</a>
+  </nav>
+  <div class="nav-tools">
+    <div class="share" id="share">
+      <button class="share-btn" id="shareBtn" aria-haspopup="true" aria-expanded="false">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-share"/></svg><span data-i18n="share.btn">分享</span>
+      </button>
+      <div class="share-pop" id="sharePop" hidden>
+        <button data-share="copy"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-link"/></svg><span data-i18n="share.copy">复制链接</span></button>
+        <a data-share="x" href="#" target="_blank" rel="noopener"><b class="sh-ic sh-x">𝕏</b><span>X</span></a>
+        <a data-share="facebook" href="#" target="_blank" rel="noopener"><b class="sh-ic sh-fb">f</b><span>Facebook</span></a>
+        <a data-share="weibo" href="#" target="_blank" rel="noopener"><b class="sh-ic sh-wb">微</b><span data-i18n="share.weibo">微博</span></a>
+        <a data-share="line" href="#" target="_blank" rel="noopener"><b class="sh-ic sh-line">L</b><span>LINE</span></a>
+      </div>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="zh">中</button><button data-lang="en">EN</button><button data-lang="ja">日</button>
+    </div>
+    <a class="btn btn-steam btn-sm" href="https://store.steampowered.com/app/5411840/" target="_blank" rel="noopener">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-steam"/></svg><span data-i18n="cta.wishlistShort">愿望单</span>
+    </a>
+    <button class="nav-burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="fp-track" id="fpTrack">
+<main>
+<!-- ===== Hero ===== -->
+<section class="hero" id="home">
+  <div class="hero-media" id="heroBg">
+    <video id="heroBgVid" muted loop playsinline preload="none" data-hd="video/hero-1080.mp4" data-sd="video/hero-720.mp4"></video>
+  </div>
+  <div class="hero-cast" id="heroCast" aria-hidden="true"></div>
+  <div class="hero-shade"></div>
+
+  <div class="hero-brand">
+    <img class="hero-logo" id="heroLogo" src="img/ui/logo-zh.webp" alt="爆炒异世界！猫娘主厨的大叔魂" width="900" height="411">
+    <p class="hero-tag" data-i18n="hero.tag">外表是软萌猫娘，灵魂是暴躁大厨</p>
+    <p class="hero-sub" data-i18n="hero.sub">俯视角动作 × 餐厅经营 ｜ 下地城搜刮魔物食材，回小馆颠锅开张</p>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-cta">
+      <a class="btn btn-gold btn-lg" href="https://store.steampowered.com/app/5411840/" target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-steam"/></svg>
+        <span data-i18n="cta.wishlist">加入 Steam 愿望单</span>
+      </a>
+      <button class="btn btn-ghost btn-lg" data-play="pv">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg>
+        <span data-i18n="cta.watchPv">观看主题曲 PV</span>
+      </button>
+    </div>
+    <ul class="hero-meta">
+      <li><b data-i18n="meta.demo">免费试玩 Demo</b><span data-i18n="meta.demoV">Steam 现已上线</span></li>
+      <li><b data-i18n="meta.release">正式发售</b><span data-i18n="meta.releaseV">2027 年第三季度</span></li>
+      <li><b data-i18n="meta.platform">平台</b><span>Steam · Windows</span></li>
+    </ul>
+  </div>
+  <button class="hero-sound" id="heroSound" aria-label="Pause" title="Pause"><span></span><span></span><span></span></button>
+  <a class="scroll-hint" href="#characters" aria-label="Scroll"><i></i></a>
+</section>
+
+<!-- ===== Characters ===== -->
+<section class="sec chars" id="characters">
+  <div class="cs-frame">
+    <div class="cs-scene">
+      <div class="chars-bg" id="charBg"><i></i><i></i></div>
+      <div class="cs-word" id="charWord" aria-hidden="true"></div>
+      <div class="char-stage" id="charStage">
+        <img class="char-ghost" id="charGhost" src="img/chars/chef.webp" alt="" hidden>
+        <img class="char-img" id="charImg" src="img/chars/milia.webp" alt="">
+        <video class="char-img char-vid" id="charVid" muted loop playsinline preload="none" hidden></video>
+      </div>
+      <div class="cs-no"><b id="charNo">01</b><span id="charTotal">/ 06</span></div>
+    </div>
+    <div class="cs-panel">
+      <div class="cs-mark" aria-hidden="true">CHARACTERS</div>
+      <span class="cs-tab" id="charTab"></span>
+      <div class="char-info" id="charInfo">
+        <p class="eyebrow" data-i18n="chars.eyebrow">CHARACTERS · 登场角色</p>
+        <h2 class="char-name" id="charName"></h2>
+        <span class="char-en" id="charEn"></span>
+        <p class="char-title" id="charTitle"></p>
+        <blockquote class="char-quote" id="charQuote"></blockquote>
+        <p class="char-desc" id="charDesc"></p>
+        <button class="btn btn-sm char-toggle" id="charToggle" hidden>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-swap"/></svg><span id="charToggleLabel"></span>
+        </button>
+      </div>
+      <div class="cs-pick">
+        <button class="cs-arrow" id="charPrev" aria-label="Prev">‹</button>
+        <div class="char-rail" id="charRail" role="tablist"></div>
+        <button class="cs-arrow" id="charNext" aria-label="Next">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Story ===== -->
+<section class="sec story" id="story">
+  <div class="sec-bg"></div>
+  <div class="sec-word" aria-hidden="true">STORY</div>
+  <div class="wrap story-grid">
+    <div class="story-text reveal">
+      <p class="eyebrow" data-i18n="story.eyebrow">WORLD · 艾索伦大陆</p>
+      <h2 class="h2" data-i18n="story.title">一觉醒来，<br>国家特级厨师成了猫娘</h2>
+      <p data-i18n="story.p1">顾大厨，40 岁，脾气火爆，对火候和食材挑剔到极点。一觉醒来，他成了异世界青芽村破旧小馆里的猫娘米莉亚。</p>
+      <p data-i18n="story.p2">在这片魔法繁荣的艾索伦大陆，人们处理魔物肉只有两种做法：水煮，或者烤焦。上一秒对客人「喵~」，下一秒心里嘟囔「火候还差一点」——中华料理的降维打击，从今天开始。</p>
+      <div class="duo">
+        <div class="duo-card">
+          <span class="duo-k" data-i18n="story.out">外在</span>
+          <b data-i18n="story.outV">「欢迎光临喵~」</b>
+        </div>
+        <div class="duo-x">×</div>
+        <div class="duo-card hot">
+          <span class="duo-k" data-i18n="story.in">内心</span>
+          <b data-i18n="story.inV">「老抽放少了！」</b>
+        </div>
+      </div>
+    </div>
+    <div class="story-art reveal">
+      <figure class="frame frame-a"><img src="img/ui/kf-s03-apron.webp" alt="" loading="lazy"></figure>
+      <figure class="frame frame-b"><img src="img/ui/kf-s02-market.webp" alt="" loading="lazy"></figure>
+      <img class="ghost-chef" src="img/chars/chef.webp" alt="" loading="lazy">
+    </div>
+  </div>
+  <div class="wrap loop reveal">
+    <div class="loop-step"><i>01</i><b data-i18n="loop.1">下地城</b><span data-i18n="loop.1s">砍怪 · 搜刮食材</span></div>
+    <div class="loop-arrow"></div>
+    <div class="loop-step"><i>02</i><b data-i18n="loop.2">活着撤离</b><span data-i18n="loop.2s">坐上热气球回家</span></div>
+    <div class="loop-arrow"></div>
+    <div class="loop-step"><i>03</i><b data-i18n="loop.3">研发菜谱</b><span data-i18n="loop.3s">把魔物做成招牌菜</span></div>
+    <div class="loop-arrow"></div>
+    <div class="loop-step"><i>04</i><b data-i18n="loop.4">开门营业</b><span data-i18n="loop.4s">颠锅掌勺 · 数钱</span></div>
+    <div class="loop-arrow"></div>
+    <div class="loop-step"><i>05</i><b data-i18n="loop.5">再往深处</b><span data-i18n="loop.5s">打造装备 · 带上伙伴</span></div>
+  </div>
+</section>
+
+<!-- ===== Gameplay ===== -->
+<section class="sec play" id="gameplay">
+  <div class="sec-word" aria-hidden="true">GAMEPLAY</div>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow" data-i18n="play.eyebrow">GAMEPLAY · 游戏玩法</p>
+      <h2 class="h2" data-i18n="play.title">左手菜刀，右手炒锅</h2>
+    </div>
+    <div class="play-tabs" id="playTabs" role="tablist"></div>
+    <div class="play-body reveal">
+      <div class="play-screen">
+        <div class="screen-inner">
+          <video id="playVideo" muted loop playsinline preload="none"></video>
+        </div>
+        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+      </div>
+      <div class="play-text">
+        <span class="play-no" id="playNo">01</span>
+        <h3 class="h3" id="playTitle"></h3>
+        <p id="playDesc"></p>
+        <ul class="play-points" id="playPoints"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Media ===== -->
+<section class="sec media" id="media">
+  <div class="sec-word" aria-hidden="true">MOVIES</div>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow" data-i18n="media.eyebrow">MEDIA · 影像资料</p>
+      <h2 class="h2" data-i18n="media.title">先看一眼，再决定要不要饿</h2>
+    </div>
+    <div class="media-grid">
+      <button class="vcard reveal" data-play="pv">
+        <img src="img/ui/poster-pv.webp" alt="" loading="lazy">
+        <span class="vcard-play"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+        <span class="vcard-cap"><small data-i18n="media.pvKind">THEME SONG PV</small><b data-i18n="media.pvTitle">主题曲 PV「はらぺこランプ」</b></span>
+      </button>
+      <button class="vcard reveal" data-play="trailer">
+        <img id="trailerPoster" src="img/ui/poster-trailer-zh.webp" alt="" loading="lazy">
+        <span class="vcard-play"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+        <span class="vcard-cap"><small data-i18n="media.trKind">GAMEPLAY TRAILER</small><b data-i18n="media.trTitle">实机演示预告</b></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Screenshots ===== -->
+<section class="sec media shots" id="shots">
+  <div class="sec-word" aria-hidden="true">SCREENSHOTS</div>
+  <div class="wrap">
+    <div class="gallery-head reveal">
+      <h3 class="h3" data-i18n="media.shots">游戏截图</h3>
+      <div class="gal-nav"><button id="galPrev" aria-label="Prev">‹</button><button id="galNext" aria-label="Next">›</button></div>
+    </div>
+    <div class="gallery reveal" id="gallery"></div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="sec cta" id="steam">
+  <div class="cta-bg"></div>
+  <div class="wrap cta-inner reveal">
+    <p class="eyebrow" data-i18n="cta.eyebrow">STEAM · 现已开放愿望单</p>
+    <h2 class="h2" data-i18n="cta.title">今晚的小馆，<br>给你留了一个位子</h2>
+    <p class="cta-p" data-i18n="cta.p">加入愿望单，发售时第一时间收到通知。免费试玩 Demo 已在 Steam 上线，可以一路玩到第五层的巨龙。</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold btn-lg" href="https://store.steampowered.com/app/5411840/" target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-steam"/></svg><span data-i18n="cta.wishlist">加入 Steam 愿望单</span>
+      </a>
+      <a class="btn btn-ghost btn-lg" href="https://store.steampowered.com/app/5411840/" target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dl"/></svg><span data-i18n="cta.demo">免费下载试玩版</span>
+      </a>
+    </div>
+    <div class="widget-wrap">
+      <iframe src="https://store.steampowered.com/widget/5411840/" title="Steam" loading="lazy" frameborder="0"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <img class="foot-studio" src="img/ui/studio.webp" alt="DongFangYuan" loading="lazy">
+    <div class="foot-links">
+      <a href="https://store.steampowered.com/app/5411840/" target="_blank" rel="noopener">Steam</a>
+      <a href="#home" data-i18n="foot.top">回到顶部</a>
+    </div>
+    <p class="foot-mail"><span data-i18n="foot.biz">商务合作 / 媒体联络</span><a id="bizMail" data-u="dongfangyuan.games" data-d="gmail.com" href="#">dongfangyuan.games [at] gmail.com</a></p>
+    <p class="foot-copy">© 2026 DongFangYuan. All rights reserved.<br><span data-i18n="foot.note">Steam 及 Steam 标志是 Valve Corporation 的商标。</span></p>
+  </div>
+</footer>
+</div>
+<nav class="fp-dots" id="fpDots" aria-label="Pages" hidden></nav>
+
+<!-- ===== Video modal ===== -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box">
+    <button class="modal-x" id="modalX" aria-label="Close">✕</button>
+    <video id="modalVideo" controls playsinline preload="none"></video>
+    <div class="modal-langs" id="modalLangs"></div>
+  </div>
+</div>
+<div class="lightbox" id="lightbox" hidden>
+  <button class="modal-x" id="lbX" aria-label="Close">✕</button>
+  <button class="lb-nav prev" id="lbPrev" aria-label="Prev">‹</button>
+  <img id="lbImg" alt="">
+  <button class="lb-nav next" id="lbNext" aria-label="Next">›</button>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-steam" viewBox="0 0 24 24"><path fill="currentColor" d="M11.98 1C6.2 1 1.46 5.45 1 11.12l5.9 2.44a3.1 3.1 0 0 1 1.76-.54l2.63-3.8v-.06a4.17 4.17 0 1 1 4.17 4.17h-.1l-3.74 2.68.01.15a3.13 3.13 0 0 1-6.2.6L1.2 15.07A11 11 0 1 0 11.98 1Zm-4.08 16.7-1.35-.56a2.35 2.35 0 1 0 1.28-3.23l1.4.58a1.73 1.73 0 1 1-1.33 3.2Zm10.53-8.53a2.78 2.78 0 1 0-5.56 0 2.78 2.78 0 0 0 5.56 0Zm-4.86 0a2.09 2.09 0 1 1 4.18 0 2.09 2.09 0 0 1-4.18 0Z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.53.85l10.2-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></symbol>
+  <symbol id="i-dl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M18 8a3 3 0 1 0-2.8-4M6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm12 6a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM8.6 13.5l6.8 4M15.4 6.5l-6.8 4M18 8a3 3 0 0 1-2.8-4"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 7h11l-3.5-3.5M17 17H6l3.5 3.5"/></symbol>
+</svg>
+
+<script src="js/i18n.js?v=9"></script>
+<script src="js/main.js?v=36"></script>
+<script src="js/fullpage.js?v=2"></script>
+</body>
+</html>
