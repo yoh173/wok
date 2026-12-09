@@ -491,7 +491,7 @@
   lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
 
   /* ---------------- video modal ---------------- */
-  var modal = $('#modal'), mv = $('#modalVideo'), hls = null, playToken = 0, hlsLib = null;
+  var modal = $('#modal'), mv = $('#modalVideo'), hv = $('#heroBgVid'), hls = null, playToken = 0, hlsLib = null;
   function loadHlsLib() {
     if (hlsLib) return hlsLib;
     hlsLib = new Promise(function (ok, fail) {
