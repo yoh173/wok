@@ -528,16 +528,17 @@
       mv.onerror = function () { clearTimeout(timer); fallback(); };
       mv.play().catch(function () {});
     };
-    // 电脑上优先用 hls.js：可以直接从 1080p 起播，网速不够再自动降档
+    // 电脑上优先用 hls.js：先从 720p 起播保证流畅，带宽足够时再由 ABR 自动升档
     loadHlsLib().then(function (Hls) {
       if (token !== playToken) return;
       if (!Hls.isSupported()) return native();
-      hls = new Hls({ capLevelToPlayerSize: false, abrEwmaDefaultEstimate: 8000000, abrBandWidthUpFactor: 0.9 });
+      hls = new Hls({ capLevelToPlayerSize: true, abrEwmaDefaultEstimate: 3000000, abrBandWidthUpFactor: 0.8 });
       hls.on(Hls.Events.ERROR, function (e, d) { if (d.fatal) { clearTimeout(timer); fallback(); } });
       hls.on(Hls.Events.MANIFEST_PARSED, function (e, d) {
-        var top = 0;
-        d.levels.forEach(function (lv, i) { if (lv.height > d.levels[top].height) top = i; });
-        hls.startLevel = top;
+        var start = -1;
+        d.levels.forEach(function (lv, i) { if (lv.height <= 720 && (start < 0 || lv.height > d.levels[start].height)) start = i; });
+        if (start < 0) { start = 0; d.levels.forEach(function (lv, i) { if (lv.height < d.levels[start].height) start = i; }); }
+        hls.startLevel = start;
         hls.startLoad();
         mv.play().catch(function () {});
       });
